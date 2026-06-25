@@ -1,0 +1,131 @@
+<!doctype html>
+
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Portfolio Fathur</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+
+  <body class="bg-black text-white font-sans">
+    <!-- NAVBAR -->
+
+    <nav class="flex justify-between items-center px-10 py-6 border-b border-gray-800">
+      <h1 class="text-blue-500 text-2xl font-bold tracking-widest">FATHUR</h1>
+      <ul class="flex gap-8 text-gray-400">
+        <li><a href="#home" class="text-blue-500">Home</a></li>
+        <li><a href="#tentang" class="hover:text-blue-500">Tentang</a></li>
+        <li><a href="#keahlian" class="hover:text-blue-500">Keahlian</a></li>
+        <li><a href="#marketplace" class="hover:text-blue-500">Marketplace</a></li>
+        <li><a href="#kontak" class="hover:text-blue-500">Kontak</a></li>
+      </ul>
+      <a href="#kontak" class="bg-blue-500 px-5 py-2 rounded-lg font-semibold hover:bg-blue-600">Hubungi</a>
+    </nav>
+
+    <!-- HERO -->
+
+    <section id="home" class="px-10 py-20 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <p class="text-blue-500 mb-4">BIODATA SAYA</p>
+
+        ```
+        <h1 class="text-5xl font-bold leading-tight mb-6">
+          Halo, Saya <span class="text-blue-500">Muh Fathur Rahman</span><br />
+          Mahasiswa Agribisnis Peternakan
+        </h1>
+
+        <p class="text-gray-400 mb-6">Saya merupakan mahasiswa jurusan Agribisnis Peternakan di Fakultas Vokasi Universitas Hasanuddin.</p>
+
+        <div class="flex gap-4">
+          <a href="#tentang" class="bg-blue-500 px-6 py-3 rounded-lg font-semibold hover:bg-blue-600">Tentang Saya</a>
+          <a href="#kontak" class="border border-gray-600 px-6 py-3 rounded-lg">Kontak Saya</a>
+        </div>
+        ```
+      </div>
+
+      <div class="p-5 rounded-3xl border border-gray-800 text-center">
+        <img src="foto..jpeg" class="rounded-2xl w-72 mx-auto border border-blue-500 shadow-[0_0_25px_#3b82f6] hover:scale-105 transition duration-300" />
+      </div>
+    </section>
+
+    <!-- TENTANG -->
+
+    <section id="tentang" class="px-10 py-20 bg-gray-900">
+      <h2 class="text-4xl font-bold mb-6">Tentang Saya</h2>
+      <p class="text-gray-400 max-w-2xl">Saya adalah mahasiswa Agribisnis Peternakan yang fokus pada usaha peternakan modern dan berkelanjutan.</p>
+    </section>
+
+    <!-- KEAHLIAN -->
+
+    <section id="keahlian" class="px-10 py-20">
+      <h2 class="text-4xl font-bold mb-10">Keahlian</h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-gray-900 p-6 rounded-2xl border border-gray-800 hover:border-blue-500 transition">
+          <i class="fas fa-cow text-3xl text-blue-500 mb-4"></i>
+          <h3 class="text-xl font-bold mb-2">Manajemen Peternakan</h3>
+        </div>
+
+        ```
+        <div class="bg-gray-900 p-6 rounded-2xl border border-gray-800 hover:border-blue-500 transition">
+          <i class="fas fa-chart-line text-3xl text-blue-500 mb-4"></i>
+          <h3 class="text-xl font-bold mb-2">Analisis Usaha</h3>
+        </div>
+
+        <div class="bg-gray-900 p-6 rounded-2xl border border-gray-800 hover:border-blue-500 transition">
+          <i class="fas fa-seedling text-3xl text-blue-500 mb-4"></i>
+          <h3 class="text-xl font-bold mb-2">Pakan Ternak</h3>
+        </div>
+        ```
+      </div>
+    </section>
+
+    <!-- MARKETPLACE -->
+
+    <section id="marketplace" class="px-10 py-20 bg-gray-900 text-center">
+      <h2 class="text-4xl font-bold mb-10">Marketplace</h2>
+
+      <button onclick="bukaToko()" class="bg-gray-800 p-6 rounded-2xl border border-gray-700 hover:border-blue-500 transition">
+        ```
+        <i class="fas fa-store text-4xl text-blue-500 mb-4"></i>
+        <h3 class="text-xl font-bold">Kunjungi Toko Saya</h3>
+        ```
+      </button>
+    </section>
+
+    <!-- SCRIPT -->
+
+    <script>
+      function bukaToko() {
+        window.open('https://shopee.co.id/', '_blank');
+        window.open('https://www.tokopedia.com/', '_blank');
+      }
+    </script>
+
+    <!-- KONTAK -->
+
+    <section id="kontak" class="px-10 py-20 bg-gray-900">
+      <h2 class="text-4xl font-bold mb-10">Kontak</h2>
+
+      <div class="space-y-4 text-gray-400">
+        <p><b>Nama:</b> Muh Fathur Rahman</p>
+        <p><b>Alamat:</b> Baraka, Enrekang</p>
+        <p><b>No WA:</b> 112233445566</p>
+      </div>
+
+      <div class="mt-6">
+        <a href="https://wa.me/112233445566" class="bg-blue-500 px-6 py-3 rounded-lg hover:bg-blue-600"> Chat WhatsApp </a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="text-center py-6 border-t border-gray-800 text-gray-500">© 2026 - Muh Fathur Rahman</footer>
+  </body>
+</html>
